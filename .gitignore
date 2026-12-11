@@ -1,0 +1,24 @@
+# ---- STM32CubeIDE / Eclipse build output ----
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.i
+
+# ---- Eclipse / IDE local metadata ----
+.metadata/
+.settings/org.eclipse.core.resources.prefs
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
